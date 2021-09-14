@@ -4,8 +4,8 @@
 ## 组件特色
 * 目前已经集成的组件（Address/Checkbox/DatePicker/Input/Radio/Select/Text/Switch/Upload），组件不满足的情况可自定义开发组件注入或者使用 `slot` 的形式进行实现
 * 校验规则已经集成 `VeeValidate` 插件，也可以自定义扩展校验规则，参考资料 [https://logaretm.github.io/vee-validate](https://logaretm.github.io/vee-validate)
-* [在线演示，可编辑](https://codesandbox.io/s/v-formshili-3hs2c)
-* [在线演示，不可编辑，移动端](https://assets.xuanmo.xin/v-form)
+* [在线演示，可编辑 >>](https://codesandbox.io/s/v-formshili-3hs2c)
+* [在线演示，不可编辑，移动端 >>](https://assets.xuanmo.xin/v-form)
 
 ## 语法约定
 * `Mixin` 公用方法使用 `__` 作为前缀
@@ -57,6 +57,8 @@ module.exports = {
   ]
 }
 ```
+
+### [使用组件 >>](https://github.com/D-xuanmo/v-form/wiki/%E7%BB%84%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E)
 
 ## 组件配置数据格式
 ### 主要字段说明
