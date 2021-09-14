@@ -47,7 +47,8 @@ Vue.use(VForm, {
 })
 ```
 
-### 修改打包配置（注：如果组件引入采取非编译之后的包，需要执行这一步，很重要！！！）
+### 修改打包配置
+> 注：如果组件引入采取非编译之后的包，需要执行这一步，很重要！！！
 ```js
 // vue.config.js
 module.exports = {
@@ -152,7 +153,8 @@ export default {
 ### 自定义规则参考资料
 * [VeeValidate 规则扩展](https://logaretm.github.io/vee-validate/guide/basics.html#validation-provider)
 
-## 可用组件（所有的组件的属性都继承自 Vant-UI 属性，不包含上传文件组件）
+## 可用组件
+> 所有的组件的属性都继承自 Vant-UI 属性，不包含上传文件组件
 |组件名|描述|
 |---|---|
 |VAddress|地址选择器|
