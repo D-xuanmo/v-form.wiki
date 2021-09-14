@@ -105,7 +105,7 @@ module.exports = {
 Vue.use(VForm, {
   validator: {
     custom: {
-      // 此处定义的值可以在`validate`函数的第二个参数接收
+      // 此处定义的值可以在 `validate` 函数的第二个参数接收
       params: ['length'],
       message: '长度不能大于{length}',
       validate: (value, { length }) => {
@@ -124,6 +124,29 @@ Vue.use(VForm, {
     }
   }
 })
+```
+
+### 局部规则
+```html
+<v-form :validator="validator" />
+```
+```js
+export default {
+  data() {
+    return {
+      validator: {
+        custom: {
+          params: ['target1', 'target2'],
+          message: '关联文字校验未通过',
+          validate: (value, { target1, target2 }, ctx) => {
+            console.log('关联校验context：', value, target1, target2, ctx)
+            return value === target1 && value === target2
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 ### 自定义规则参考资料
