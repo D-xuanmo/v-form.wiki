@@ -58,6 +58,74 @@ module.exports = {
 ```
 
 ## 组件配置数据格式
+### 主要字段说明
+* key：组件内的每个子组件标识，一般用于后端数据字段
+* value：组件渲染时的默认数据
+* rules：子组件的所有规则字段
+
 ### 组件默认的数据格式
-```js
+```json
+[
+  {
+    "key": "text1",
+    "value": "",
+    "rules": {
+      "label": "文字1",
+      "type": "VInput",
+      "vRules": "required|custom:@text2,@text3",
+      "placeholder": "请输入文字",
+      "errMsg": "请输入文字"
+    }
+  }
+]
 ```
+
+### 扁平数据结构
+```json
+[
+  {
+    "key": "text1",
+    "value": "",
+    "label": "文字1",
+    "type": "VInput",
+    "vRules": "required|custom:@text2,@text3",
+    "placeholder": "请输入文字",
+    "errMsg": "请输入文字"
+  }
+]
+```
+
+## 自定义校验规则
+> 自定义校验规则分为全局规则、局部规则两种模式
+1. 全局规则：整个组件全局共享
+1. 局部规则：只针对当前组件使用生效
+
+### 全局规则
+```js
+Vue.use(VForm, {
+  validator: {
+    custom: {
+      // 此处定义的值可以在`validate`函数的第二个参数接收
+      params: ['length'],
+      message: '长度不能大于{length}',
+      validate: (value, { length }) => {
+        return value.length <= length
+      }
+    },
+
+    // 关联校验，可将多个表单项的值做比对
+    target: {
+      params: ['target1', 'target2'],
+      message: '关联校验失败',
+      // validate 第三个参数为正在执行校验相关联的组件实例
+      validate: (value, { target1, target2 }, ctx) => {
+        return value === target1 && value === target2
+      }
+    }
+  }
+})
+```
+
+### 自定义规则参考资料
+* [VeeValidate 规则扩展](https://logaretm.github.io/vee-validate/guide/basics.html#validation-provider)
+
