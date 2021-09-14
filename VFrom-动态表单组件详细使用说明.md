@@ -152,3 +152,18 @@ export default {
 ### 自定义规则参考资料
 * [VeeValidate 规则扩展](https://logaretm.github.io/vee-validate/guide/basics.html#validation-provider)
 
+## 可用组件（所有的组件的属性都继承自 Vant-UI 属性，不包含上传文件组件）
+|组件名|描述|
+|---|---|
+|VAddress|地址选择器|
+|VCheckbox|复选框|
+|VRadio|单选框|
+|VInput|输入框|
+|VNumberKeyboard|数字输入框|
+|VVerificationCode|短信验证码|
+|VDatePicker|时间选择器|
+|VDatePickerRange|时间区间选择器|
+|VSelect|下拉选择框|
+|VSwitch|开关按钮|
+|VText|纯文字展示|
+|VUpload|文件上传|
