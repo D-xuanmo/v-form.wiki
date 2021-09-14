@@ -19,7 +19,7 @@
 $ yarn add @xuanmo/v-form
 ```
 
-1. 项目中引入组件并启用
+### 项目中引入组件并启用
 ```js
 import VForm from '@xuanmo/v-form'
 import '@xuanmo/v-form/packages/style/index.less'
@@ -47,7 +47,7 @@ Vue.use(VForm, {
 })
 ```
 
-2. 修改打包配置（注：如果组件引入采取非编译之后的包，需要执行这一步，很重要！！！）
+### 修改打包配置（注：如果组件引入采取非编译之后的包，需要执行这一步，很重要！！！）
 ```js
 // vue.config.js
 module.exports = {
